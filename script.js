@@ -13,7 +13,7 @@
     // =================== 1. CONFIGURATION ===================
     const projectID = "talha-trader-admin-panel-lock";
     const dbURL = `https://${projectID}-default-rtdb.firebaseio.com/users.json`;
-    const logoURL = "https://logo-png-sigma.vercel.app/qx.svg";
+    const logoURL = "https://feiugum-codes.netlify.app/imgs/qx.svg";
     
     // =================== 2. UID LOGIC ===================
     let myUID = localStorage.getItem('talha_script_uid');
